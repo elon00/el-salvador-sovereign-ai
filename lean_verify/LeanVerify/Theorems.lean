@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms el_salvador_sovereign_ai_paused_fail_closed
+#print axioms el_salvador_sovereign_ai_bad_sig_fail_closed
+#print axioms el_salvador_sovereign_ai_replay_rejected
+#print axioms el_salvador_sovereign_ai_exec_preserves_quota
+end LeanVerify
